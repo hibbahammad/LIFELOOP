@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "LIFELOOP",
+    "slug": "lifeloop",
+    "version": "0.0.0",
+    "scheme": "lifeloop",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["ios", "android", "web"]
+  }
+}

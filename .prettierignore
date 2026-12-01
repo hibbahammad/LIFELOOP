@@ -1,0 +1,11 @@
+node_modules
+.turbo
+dist
+build
+out
+.next
+.expo
+coverage
+pnpm-lock.yaml
+next-env.d.ts
+*.tsbuildinfo

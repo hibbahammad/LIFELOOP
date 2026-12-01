@@ -1,0 +1,9 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+
+nodeLinker: hoisted
+autoInstallPeers: true
+preferWorkspacePackages: true
+allowBuilds:
+  esbuild@0.28.2: true
